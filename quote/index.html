@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>商业模式与报价说明｜晓年科技</title>
+<meta name="description" content="晓年科技商务报价说明：两种部署模式、16 类业务场景、透明收费口径、服务等级 SLA 与商务条款。">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<!-- ============================================================
+     Icon sprite
+     ============================================================ -->
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4.5 12h14M13 6.5l5.5 5.5L13 17.5"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+  <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5.5 6.5 6.5L9 18.5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 6.8"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-printer" viewBox="0 0 24 24"><path d="M7 8V3.5h10V8"/><path d="M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/><rect x="7" y="14" width="10" height="6.5" rx="1.2"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7.2 18.5h9.6a4 4 0 0 0 .5-7.97A6 6 0 0 0 5.8 9.7a4.4 4.4 0 0 0 1.4 8.8Z"/></symbol>
+  <symbol id="i-server" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="6.5" rx="1.8"/><rect x="4" y="13.5" width="16" height="6.5" rx="1.8"/><path d="M8 7.25h.01M8 16.75h.01M12 7.25h4M12 16.75h4"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 4.8-9 4.8-9-4.8L12 3Z"/><path d="m3 12 9 4.8 9-4.8"/><path d="m3 16.2 9 4.8 9-4.8"/></symbol>
+  <symbol id="i-devices" viewBox="0 0 24 24"><rect x="2.5" y="5" width="13" height="9.5" rx="1.8"/><path d="M7 18.5h4M9 14.5v4"/><rect x="16.5" y="9" width="5" height="10" rx="1.4"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20.5 11.5a8 8 0 0 1-11.8 7L4 20l1.4-4.3a8 8 0 1 1 15.1-4.2Z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M6 4v6M6 14v6M12 4v2.5M12 10.5v9.5M18 4v8M18 16v4"/><circle cx="6" cy="12" r="2"/><circle cx="12" cy="8.5" r="2"/><circle cx="18" cy="14" r="2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.3c0 4.6 3.1 7.8 7.5 9.7 4.4-1.9 7.5-5.1 7.5-9.7V6L12 3Z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></symbol>
+  <symbol id="i-unlock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V7.8a4 4 0 0 1 7.6-1.7"/><path d="M12 14.5v2.5"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.5-3.5L4 9.5"/><path d="M4 5v4.5h4.5"/><path d="M4 13a8 8 0 0 0 14.5 3.5L20 14.5"/><path d="M20 19v-4.5h-4.5"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3.5" y="6" width="17" height="13.5" rx="2.5"/><path d="M3.5 10.5h17"/><path d="M15.5 14.5h5v3h-5a1.5 1.5 0 0 1 0-3Z"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M8.5 14.5a6 6 0 1 1 7 0c-.8.6-1 1.5-1 2.5h-5c0-1-.2-1.9-1-2.5Z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.5 9.7l5.9-.8L12 3.5Z"/></symbol>
+  <symbol id="i-crown" viewBox="0 0 24 24"><path d="m3.5 7.5 4.2 3.6L12 4.5l4.3 6.6 4.2-3.6-1.7 9.8H5.2L3.5 7.5Z"/><path d="M5.5 20.5h13"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 19.5c.4-3.4 2.6-5.3 6-5.3s5.6 1.9 6 5.3"/><path d="M16 5.2a3.2 3.2 0 0 1 0 5.6M17.5 14.6c2 .7 3.2 2.3 3.5 4.9"/></symbol>
+  <symbol id="i-factory" viewBox="0 0 24 24"><path d="M3 21V10l5 3V9l5 3V4h4v17H3Z"/><path d="M7 21v-3M11 21v-3M15 21v-3"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 6h11v10H3z"/><path d="M14 9h4l3 3v4h-7V9Z"/><circle cx="7" cy="18.5" r="2"/><circle cx="17" cy="18.5" r="2"/></symbol>
+  <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3 12.5h18M10.5 12.5v2h3v-2"/></symbol>
+  <symbol id="i-file-check" viewBox="0 0 24 24"><path d="M14 3.5H7a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8.5L14 3.5Z"/><path d="M14 3.5v5h5M8.8 14.5l2.1 2.1 4.3-4.4"/></symbol>
+  <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3.5h6M10 3.5v6.2L4.8 18a2.2 2.2 0 0 0 1.9 3.2h10.6a2.2 2.2 0 0 0 1.9-3.2L14 9.7V3.5"/><path d="M7.4 15h9.2"/></symbol>
+  <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/><path d="m19 15 .8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h5a3 3 0 0 0 3-3V9"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="11.5" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 7.8h.01"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8.5 8h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></symbol>
+</svg>
+
+<!-- ============================================================
+     Header
+     ============================================================ -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="brand" href="../index.html" aria-label="晓年科技 · 首页">
+      <img class="brand-mark" src="assets/xn-logo-mark.png" width="42" height="42" alt="">
+      <span class="brand-text"><strong>晓年科技</strong></span>
+    </a>
+
+    <nav class="header-nav" id="siteNav" aria-label="主导航">
+      <a href="../index.html">首页</a>
+      <a href="../about.html">企业介绍</a>
+      <div class="nav-sub">
+        <div class="nav-sub__bar">
+          <a href="../agri-chem-solutions.html">农资数字化方案</a>
+          <details class="nav-sub__disclosure">
+            <summary class="nav-sub__toggle" aria-label="展开农资数字化方案"></summary>
+          </details>
+        </div>
+        <div class="nav-sub__panel">
+          <div class="nav-sub__grid">
+            <div class="nav-sub__col">
+              <div class="nav-sub__title">生产制造</div>
+              <a href="../fertilizer-solutions.html">化肥生产</a>
+              <a href="../pesticide-solutions.html">农药制剂</a>
+            </div>
+            <div class="nav-sub__col">
+              <div class="nav-sub__title">流通服务</div>
+              <a href="../trade-solutions.html">农资流通</a>
+              <a href="../wechat-mall.html">农资电商</a>
+            </div>
+            <div class="nav-sub__col">
+              <div class="nav-sub__title">配套服务</div>
+              <a href="../laboratory-system.html">检测机构</a>
+              <a href="../pesticide-registration.html">登记代办</a>
+            </div>
+            <div class="nav-sub__col">
+              <div class="nav-sub__title">获客建站</div>
+              <a href="../geo.html">GEO获客</a>
+              <a href="../website-building.html">网站小程序</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="../cases.html">案例展示</a>
+      <a class="is-active" href="index.html" aria-current="page">商务报价</a>
+      <a href="../news.html">新闻中心</a>
+      <a href="../contact.html">联系我们</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="header-cta" href="../contact.html">预约咨询</a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="菜单" aria-controls="mobileNav" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <nav class="mobile-nav" id="mobileNav" aria-label="移动端主导航">
+    <a href="../index.html">首页</a>
+    <a href="../about.html">企业介绍</a>
+    <div class="mobile-nav__group">
+      <a class="mobile-nav__group-title" href="../agri-chem-solutions.html">农资数字化方案</a>
+      <div class="mobile-nav__sub">
+        <span>生产制造</span>
+        <a href="../fertilizer-solutions.html">化肥生产</a>
+        <a href="../pesticide-solutions.html">农药制剂</a>
+        <span>流通服务</span>
+        <a href="../trade-solutions.html">农资流通</a>
+        <a href="../wechat-mall.html">农资电商</a>
+        <span>配套服务</span>
+        <a href="../laboratory-system.html">检测机构</a>
+        <a href="../pesticide-registration.html">登记代办</a>
+        <span>获客建站</span>
+        <a href="../geo.html">GEO获客</a>
+        <a href="../website-building.html">网站小程序</a>
+      </div>
+    </div>
+    <a href="../cases.html">案例展示</a>
+    <a class="is-active" href="index.html" aria-current="page">商务报价</a>
+    <a href="../news.html">新闻中心</a>
+    <a href="../contact.html">联系我们</a>
+  </nav>
+  <span class="scroll-progress" id="scrollProgress" aria-hidden="true"></span>
+</header>
+
+<!-- ============================================================
+     Hero
+     ============================================================ -->
+<section class="hero" id="top" aria-labelledby="heroTitle">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <nav class="breadcrumb" aria-label="面包屑">
+        <span>首页</span><span class="sep" aria-hidden="true">/</span><span aria-current="page">商务报价</span>
+      </nav>
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>晓年科技 · 商务方案</p>
+      <h1 id="heroTitle">商业模式<br><span>与报价说明</span></h1>
+      <p class="hero-lead">一屏看懂 · 两种部署 · 按需选型</p>
+      <p class="hero-desc">面向农化企业、经销平台与检测机构，<br>用清晰的定价口径，把每一笔数字化投入算清楚。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#scenes">查看场景报价<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <button class="btn btn-ghost" type="button" data-print><svg class="icon" aria-hidden="true"><use href="#i-printer"/></svg>打印 / 存为 PDF</button>
+      </div>
+      <div class="hero-stats" role="list" aria-label="报价概览">
+        <div class="stat" role="listitem">
+          <div class="stat-num"><span class="num">2</span><small>种</small></div>
+          <div class="stat-label">部署模式</div>
+        </div>
+        <div class="stat" role="listitem">
+          <div class="stat-num"><span class="num">16</span><small>类</small></div>
+          <div class="stat-label">业务场景</div>
+        </div>
+        <div class="stat" role="listitem">
+          <div class="stat-num ratio num">5:3:2</div>
+          <div class="stat-label">付款节奏</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <div class="quote-stack">
+        <div class="quote-sheet-back"></div>
+        <div class="quote-sheet">
+          <div class="q-head">
+            <div class="q-brand">
+              <img src="assets/xn-logo-mark.png" width="22" height="22" alt="">
+              <span>晓年科技</span>
+              <small>商务报价单</small>
+            </div>
+            <span class="q-tag">QUOTE</span>
+          </div>
+          <div class="q-title">农化企业数字化报价</div>
+          <div class="q-meta"><span>报价编号 XN-2026-12</span><span>有效期 30 天</span></div>
+          <div class="q-rows">
+            <div class="q-row"><span>部署模式</span><strong>独立部署 / 云托管</strong></div>
+            <div class="q-row"><span>业务场景</span><strong>16 类 · 按需选配</strong></div>
+            <div class="q-row"><span>首年场景投入</span><strong class="blue">¥2–30 万<small> / 场景</small></strong></div>
+            <div class="q-row"><span>付款节奏</span><strong>5 : 3 : 2</strong></div>
+          </div>
+          <div class="q-foot"><span class="q-dot"></span>含 2 轮实施期调整 · 次年维护 20% 起</div>
+        </div>
+        <span class="hero-chip chip-a"><svg class="icon"><use href="#i-server"/></svg>独立部署<small>买断</small></span>
+        <span class="hero-chip chip-b"><svg class="icon"><use href="#i-cloud"/></svg>晓年云托管<small>SaaS</small></span>
+        <span class="hero-chip chip-c"><svg class="icon"><use href="#i-shield"/></svg>数据自主可控</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     Quick index
+     ============================================================ -->
+<nav class="quick-index" aria-label="快速导航">
+  <div class="container">
+    <div class="quick-card">
+      <a class="quick-item" href="#advantages" data-quick="advantages"><span class="quick-ico"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg></span><span>核心优势</span></a>
+      <a class="quick-item" href="#deploy" data-quick="deploy"><span class="quick-ico"><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg></span><span>部署模式</span></a>
+      <a class="quick-item" href="#pricing" data-quick="pricing"><span class="quick-ico"><svg class="icon" aria-hidden="true"><use href="#i-wallet"/></svg></span><span>收费模式</span></a>
+      <a class="quick-item" href="#scenes" data-quick="scenes"><span class="quick-ico"><svg class="icon" aria-hidden="true"><use href="#i-calc"/></svg></span><span>场景报价</span></a>
+      <a class="quick-item" href="#sla" data-quick="sla"><span class="quick-ico"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><span>服务等级</span></a>
+      <a class="quick-item" href="#terms" data-quick="terms"><span class="quick-ico"><svg class="icon" aria-hidden="true"><use href="#i-file-check"/></svg></span><span>商务条款</span></a>
+      <a class="quick-item" href="#process" data-quick="process"><span class="quick-ico"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg></span><span>合作流程</span></a>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+
+  <!-- ============================================================
+       01 Advantages
+       ============================================================ -->
+  <section class="section" id="advantages" data-section aria-labelledby="advantagesTitle">
+    <div class="container">
+      <header class="section-head">
+        <div class="section-meta"><span class="idx">01</span><span class="rule" aria-hidden="true"></span><span class="kicker">选择理由</span></div>
+        <div class="section-row">
+          <h2 id="advantagesTitle">为什么选我们</h2>
+          <span class="tag">7 个理由</span>
+        </div>
+        <p class="section-desc">经得起时间检验的底座，加上持续进化的能力。</p>
+      </header>
+
+      <div class="adv-grid">
+        <article class="adv-card" data-no="01">
+          <div class="adv-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></div>
+          <h3>成熟底座</h3>
+          <p>20 年企业级系统沉淀，<span class="hl">权限、审批、报表</span>久经检验</p>
+        </article>
+        <article class="adv-card" data-no="02">
+          <div class="adv-icon"><svg class="icon" aria-hidden="true"><use href="#i-devices"/></svg></div>
+          <h3>双端一致</h3>
+          <p>PC 与移动同一套体验，<span class="hl">无需采购两套</span></p>
+        </article>
+        <article class="adv-card" data-no="03">
+          <div class="adv-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></div>
+          <h3>对话取数</h3>
+          <p>企业微信里说句话就能<span class="hl">查数、录单、补资料</span></p>
+        </article>
+        <article class="adv-card" data-no="04">
+          <div class="adv-icon"><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg></div>
+          <h3>随需而变</h3>
+          <p>表单、流程、字段、报表<span class="hl">几乎 100% 可改</span></p>
+        </article>
+        <article class="adv-card" data-no="05">
+          <div class="adv-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></div>
+          <h3>数据不出企业</h3>
+          <p>部署在<span class="hl">自有服务器</span>，没有第三方接触通道</p>
+        </article>
+        <article class="adv-card" data-no="06">
+          <div class="adv-icon"><svg class="icon" aria-hidden="true"><use href="#i-unlock"/></svg></div>
+          <h3>退出零锁定</h3>
+          <p>系统、数据、文档与二开代码<span class="hl">全部归贵司</span></p>
+        </article>
+
+        <article class="adv-wide">
+          <div class="adv-icon"><svg class="icon" aria-hidden="true"><use href="#i-refresh"/></svg></div>
+          <div class="adv-wide-copy">
+            <h3>维护期内持续升级，AI 能力不断进化</h3>
+            <p>版本升级、功能增强、安全补丁，以及模型版本、行业知识库、新技能的远程推送——交付后系统仍在进化。</p>
+          </div>
+          <span class="adv-wide-badge"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg>持续进化</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       02 Deployment
+       ============================================================ -->
+  <section class="section band" id="deploy" data-section aria-labelledby="deployTitle">
+    <div class="container">
+      <header class="section-head">
+        <div class="section-meta"><span class="idx">02</span><span class="rule" aria-hidden="true"></span><span class="kicker">部署方式</span></div>
+        <div class="section-row">
+          <h2 id="deployTitle">怎么部署</h2>
+          <span class="tag">两种模式</span>
+        </div>
+        <p class="section-desc">按预算、IT 运维能力与数据权限要求选型。</p>
+      </header>
+
+      <div class="deploy-grid">
+        <article class="plan">
+          <div class="plan-head">
+            <div class="plan-icon"><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg></div>
+            <div>
+              <h3>晓年云托管</h3>
+              <p class="plan-mode">模式一 · SaaS 部署</p>
+            </div>
+          </div>
+          <div class="plan-price-wrap">
+            <p class="price-cap">首次费用</p>
+            <p class="plan-price"><span class="cur">¥</span><strong class="num">4</strong><span class="unit">万起</span></p>
+            <p class="plan-sub">次年 <b>1.2 万/年</b>（全包）</p>
+          </div>
+          <ul class="plan-list">
+            <li><span class="li-mark ok"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><span><strong>省心：</strong>无需域名、备案、服务器</span></li>
+            <li><span class="li-mark warn"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></span><span><strong>数据在晓年云</strong>，最高权限在晓年</span></li>
+            <li><span class="li-mark ok"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><span><strong>适合：</strong>无专职 IT 的团队</span></li>
+          </ul>
+        </article>
+
+        <article class="plan plan-featured">
+          <span class="plan-flag"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>自主可控</span>
+          <div class="plan-head">
+            <div class="plan-icon"><svg class="icon" aria-hidden="true"><use href="#i-server"/></svg></div>
+            <div>
+              <h3>独立部署</h3>
+              <p class="plan-mode">模式二 · 买断部署</p>
+            </div>
+          </div>
+          <div class="plan-price-wrap">
+            <p class="price-cap">首次费用</p>
+            <p class="plan-price"><span class="cur">¥</span><strong class="num">4.8</strong><span class="unit">万起</span></p>
+            <p class="plan-sub">次年 <b>20% 服务费</b>（自愿）</p>
+          </div>
+          <ul class="plan-list">
+            <li><span class="li-mark ok"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><span><strong>代码、数据、权限</strong>全在自己账户</span></li>
+            <li><span class="li-mark warn"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></span><span>前期部署调试对接稍多</span></li>
+            <li><span class="li-mark ok"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><span><strong>适合：</strong>重数据自主的企业</span></li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="choice-tip">
+        <svg class="icon" aria-hidden="true"><use href="#i-bulb"/></svg>
+        <p><strong>一句话选择：</strong>想开箱即用选云托管；想完全自主、后续自己开发，选独立部署。服务器费用两者不同：云托管已含，独立部署约 <span class="num">3000 元/年</span>自付。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       03 Pricing
+       ============================================================ -->
+  <section class="section" id="pricing" data-section aria-labelledby="pricingTitle">
+    <div class="container">
+      <header class="section-head">
+        <div class="section-meta"><span class="idx">03</span><span class="rule" aria-hidden="true"></span><span class="kicker">费用结构</span></div>
+        <div class="section-row">
+          <h2 id="pricingTitle">收费模式</h2>
+          <span class="tag">独立部署</span>
+        </div>
+        <p class="section-desc">首年投入与次年运营费用，一次讲清。</p>
+      </header>
+
+      <div class="pricing-grid">
+        <aside class="pricing-aside" aria-label="费用结构速览">
+          <span class="aside-kicker">费用结构速览</span>
+          <h3>钱花在哪，<br>一眼看清</h3>
+          <div class="aside-points">
+            <div class="aside-point">
+              <span>首年支出</span>
+              <strong>场景费 + 交付费</strong>
+              <small>+ 阿里云服务器（按实自付）</small>
+            </div>
+            <div class="aside-point">
+              <span>次年起</span>
+              <strong>维护费 20% / 30%</strong>
+              <small>+ 按需定制开发</small>
+            </div>
+          </div>
+          <p class="aside-foot"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span>服务器由阿里云直付，不代收、不加价。</span></p>
+        </aside>
+
+        <div class="timeline">
+          <article class="period">
+            <header class="period-head">
+              <div class="period-title">
+                <div class="period-icon"><svg class="icon" aria-hidden="true"><use href="#i-wallet"/></svg></div>
+                <h3>首年 · 交付年</h3>
+              </div>
+              <span class="period-badge">一次性投入</span>
+            </header>
+            <div class="price-rows">
+              <div class="price-row">
+                <div class="price-line">
+                  <span class="p-name">场景费 + 交付费</span>
+                  <span class="leader" aria-hidden="true"></span>
+                  <span class="p-val num">2–30 万<span class="per">/场景</span></span>
+                </div>
+                <p class="p-sub">调研 · 设计 · 开发 · 初始化 · 2 轮调整 · 培训 · AI 接入</p>
+              </div>
+              <div class="price-row">
+                <div class="price-line">
+                  <span class="p-name">维护费</span>
+                  <span class="leader" aria-hidden="true"></span>
+                  <span class="p-val">赠送 6 个月</span>
+                </div>
+                <p class="p-sub">交付后赠送半年</p>
+              </div>
+              <div class="price-row">
+                <div class="price-line">
+                  <span class="p-name">阿里云服务器</span>
+                  <span class="leader" aria-hidden="true"></span>
+                  <span class="p-val num">0.1–2 万<span class="per">/年</span></span>
+                </div>
+                <p class="p-sub">贵司直付，不代收不加价</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="period">
+            <header class="period-head">
+              <div class="period-title">
+                <div class="period-icon"><svg class="icon" aria-hidden="true"><use href="#i-refresh"/></svg></div>
+                <h3>次年及以后 · 运营年</h3>
+              </div>
+              <span class="period-badge">每年预付</span>
+            </header>
+            <div class="price-rows">
+              <div class="price-row">
+                <div class="price-line">
+                  <span class="p-name">维护费</span>
+                  <span class="leader" aria-hidden="true"></span>
+                  <span class="p-val num">20% / 30%</span>
+                </div>
+                <p class="p-sub">标准 20% ｜ 专业 30%</p>
+              </div>
+              <div class="price-row">
+                <div class="price-line">
+                  <span class="p-name">场景升级与 AI 运营</span>
+                  <span class="leader" aria-hidden="true"></span>
+                  <span class="p-val">含在维护费</span>
+                </div>
+                <p class="p-sub">版本补丁 · 巡检备份 · 新技能推送</p>
+              </div>
+              <div class="price-row">
+                <div class="price-line">
+                  <span class="p-name">定制开发</span>
+                  <span class="leader" aria-hidden="true"></span>
+                  <span class="p-val">按需计</span>
+                </div>
+                <p class="p-sub">1,500 元/人天，5 人天起订，走变更单</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       04 Scenarios
+       ============================================================ -->
+  <section class="section band" id="scenes" data-section aria-labelledby="scenesTitle">
+    <div class="container">
+      <header class="section-head">
+        <div class="section-meta"><span class="idx">04</span><span class="rule" aria-hidden="true"></span><span class="kicker">场景清单</span></div>
+        <div class="section-row">
+          <h2 id="scenesTitle">场景报价</h2>
+          <span class="tag">16 个场景</span>
+        </div>
+        <p class="section-desc">选择分类查看，单位为万元，一次性场景费 + 交付费。可点击「＋」把场景加入报价试算。</p>
+      </header>
+
+      <div class="scene-layout">
+        <aside class="scene-cats" role="tablist" aria-label="业务场景分类" aria-orientation="vertical">
+          <button class="cat-btn is-active" type="button" role="tab" id="tab-crm" aria-controls="panel-crm" aria-selected="true" data-cat="crm">
+            <span class="cat-icon"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></span>
+            <span class="cat-text"><strong>CRM · 客户经营</strong><small>3 个场景</small></span>
+            <span class="cat-arrow" aria-hidden="true"><svg class="icon"><use href="#i-chevron"/></svg></span>
+          </button>
+          <button class="cat-btn" type="button" role="tab" id="tab-erp" aria-controls="panel-erp" aria-selected="false" tabindex="-1" data-cat="erp">
+            <span class="cat-icon"><svg class="icon" aria-hidden="true"><use href="#i-factory"/></svg></span>
+            <span class="cat-text"><strong>ERP · 生产制造</strong><small>3 个场景</small></span>
+            <span class="cat-arrow" aria-hidden="true"><svg class="icon"><use href="#i-chevron"/></svg></span>
+          </button>
+          <button class="cat-btn" type="button" role="tab" id="tab-trade" aria-controls="panel-trade" aria-selected="false" tabindex="-1" data-cat="trade">
+            <span class="cat-icon"><svg class="icon" aria-hidden="true"><use href="#i-truck"/></svg></span>
+            <span class="cat-text"><strong>流通 · 终端 · 财务</strong><small>3 个场景</small></span>
+            <span class="cat-arrow" aria-hidden="true"><svg class="icon"><use href="#i-chevron"/></svg></span>
+          </button>
+          <button class="cat-btn" type="button" role="tab" id="tab-mgmt" aria-controls="panel-mgmt" aria-selected="false" tabindex="-1" data-cat="mgmt">
+            <span class="cat-icon"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg></span>
+            <span class="cat-text"><strong>管理支撑</strong><small>2 个场景</small></span>
+            <span class="cat-arrow" aria-hidden="true"><svg class="icon"><use href="#i-chevron"/></svg></span>
+          </button>
+          <button class="cat-btn" type="button" role="tab" id="tab-reg" aria-controls="panel-reg" aria-selected="false" tabindex="-1" data-cat="reg">
+            <span class="cat-icon"><svg class="icon" aria-hidden="true"><use href="#i-file-check"/></svg></span>
+            <span class="cat-text"><strong>农药登记 · 合规</strong><small>2 个场景</small></span>
+            <span class="cat-arrow" aria-hidden="true"><svg class="icon"><use href="#i-chevron"/></svg></span>
+          </button>
+          <button class="cat-btn" type="button" role="tab" id="tab-lab" aria-controls="panel-lab" aria-selected="false" tabindex="-1" data-cat="lab">
+            <span class="cat-icon"><svg class="icon" aria-hidden="true"><use href="#i-flask"/></svg></span>
+            <span class="cat-text"><strong>实验室</strong><small>3 个场景</small></span>
+            <span class="cat-arrow" aria-hidden="true"><svg class="icon"><use href="#i-chevron"/></svg></span>
+          </button>
+        </aside>
+
+        <div class="scene-panels">
+          <!-- CRM -->
+          <section class="scene-panel" id="panel-crm" role="tabpanel" aria-labelledby="tab-crm" data-cat="crm">
+            <div class="panel-head"><h3>CRM · 客户经营</h3><span>3 个场景</span></div>
+            <div class="scene-grid">
+              <article class="scene-card" data-scene data-key="crm-fert" data-name="CRM · 化肥企业" data-min="3" data-max="12">
+                <div class="scene-top">
+                  <span class="scene-kicker">场景 01 <span class="scene-picked">已选 <b>1</b></span></span>
+                  <span class="scene-price"><span class="cny">¥</span>3–12<span class="unit">万</span></span>
+                </div>
+                <h4>CRM · 化肥企业</h4>
+                <p class="scene-sum">客户 · 化肥销售 · 冬储与返点</p>
+                <div class="scene-foot">
+                  <p class="scene-note">标准版 3–4；专业版（渠道政策、返利、多级客户）6–12</p>
+                  <button class="scene-add" type="button" aria-pressed="false" aria-label="将 CRM · 化肥企业 加入报价试算"><svg class="icon ico-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon ico-check" aria-hidden="true"><use href="#i-check"/></svg></button>
+                </div>
+              </article>
+              <article class="scene-card" data-scene data-key="crm-pest" data-name="CRM · 农药企业" data-min="5" data-max="10">
+                <div class="scene-top">
+                  <span class="scene-kicker">场景 02 <span class="scene-picked">已选 <b>1</b></span></span>
+                  <span class="scene-price"><span class="cny">¥</span>5–10<span class="unit">万</span></span>
+                </div>
+                <h4>CRM · 农药企业</h4>
+                <p class="scene-sum">客户 · 订单 · 渠道管控</p>
+                <div class="scene-foot">
+                  <p class="scene-note">含客户档案、拜访、商机、订单与渠道管控</p>
+                  <button class="scene-add" type="button" aria-pressed="false" aria-label="将 CRM · 农药企业 加入报价试算"><svg class="icon ico-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon ico-check" aria-hidden="true"><use href="#i-check"/></svg></button>
+                </div>
+              </article>
+              <article class="scene-card" data-scene data-key="crm-ecom" data-name="CRM · 电商企业" data-min="5" data-max="8">
+                <div class="scene-top">
+                  <span class="scene-kicker">场景 03 <span class="scene-picked">已选 <b>1</b></span></span>
+                  <span class="scene-price"><span class="cny">¥</span>5–8<span class="unit">万</span></span>
+                </div>
+                <h4>CRM · 电商企业</h4>
+                <p class="scene-sum">客户资产 · 队伍人效 · 农时复购</p>
+                <div class="scene-foot">
+                  <p class="scene-note">复用 CRM 底座，加农时复购与队伍人效模块</p>
+                  <button class="scene-add" type="button" aria-pressed="false" aria-label="将 CRM · 电商企业 加入报价试算"><svg class="icon ico-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon ico-check" aria-hidden="true"><use href="#i-check"/></svg></button>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- ERP -->
+          <section class="scene-panel" id="panel-erp" role="tabpanel" aria-labelledby="tab-erp" data-cat="erp" hidden>
+            <div class="panel-head"><h3>ERP · 生产制造</h3><span>3 个场景</span></div>
+            <div class="scene-grid">
+              <article class="scene-card" data-scene data-key="erp-small" data-name="化肥小型工厂" data-min="8" data-max="15">
+                <div class="scene-top">
+                  <span class="scene-kicker">场景 01 <span class="scene-picked">已选 <b>1</b></span></span>
+                  <span class="scene-price"><span class="cny">¥</span>8–15<span class="unit">万</span></span>
+                </div>
+                <h4>化肥小型工厂</h4>
+                <p class="scene-sum">从配方、采购到生产、发货与回款</p>
+                <div class="scene-foot">
+                  <p class="scene-note">配方 + 产供销一体，按模块范围核定</p>
+                  <button class="scene-add" type="button" aria-pressed="false" aria-label="将 化肥小型工厂 加入报价试算"><svg class="icon ico-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon ico-check" aria-hidden="true"><use href="#i-check"/></svg></button>
+                </div>
+              </article>
+              <article class="scene-card" data-scene data-key="erp-large" data-name="化肥中大型企业" data-min="15" data-max="30">
+                <div class="scene-top">
+                  <span class="scene-kicker">场景 02 <span class="scene-picked">已选 <b>1</b></span></span>
+                  <span class="scene-price"><span class="cny">¥</span>15–30<span class="unit">万</span></span>
+                </div>
+                <h4>化肥中大型企业</h4>
+                <p class="scene-sum">配方 · 产供销 · 资金结算</p>
+                <div class="scene-foot">
+                  <p class="scene-note">多组织、资金结算与成本核算，按模块范围核定</p>
+                  <button class="scene-add" type="button" aria-pressed="false" aria-label="将 化肥中大型企业 加入报价试算"><svg class="icon ico-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon ico-check" aria-hidden="true"><use href="#i-check"/></svg></button>
+                </div>
+              </article>
+              <article class="scene-card" data-scene data-key="erp-oem" data-name="化肥代工厂" data-min="6" data-max="12">
+                <div class="scene-top">
+                  <span class="scene-kicker">场景 03 <span class="scene-picked">已选 <b>1</b></span></span>
+                  <span class="scene-price"><span class="cny">¥</span>6–12<span class="unit">万</span></span>
+                </div>
+                <h4>化肥代工厂</h4>
+                <p class="scene-sum">采购直入 · 无批次 · 定价审批</p>
+                <div class="scene-foot">
+                  <p class="scene-note">简化批次与仓储，含代工定价审批</p>
+                  <button class="scene-add" type="button" aria-pressed="false" aria-label="将 化肥代工厂 加入报价试算"><svg class="icon ico-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon ico-check" aria-hidden="true"><use href="#i-check"/></svg></button>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- Trade -->
+          <section class="scene-panel" id="panel-trade" role="tabpanel" aria-labelledby="tab-trade" data-cat="trade" hidden>
+            <div class="panel-head"><h3>流通 · 终端 · 财务</h3><span>3 个场景</span></div>
+            <div class="scene-grid">
+              <article class="scene-card" data-scene data-key="trade-platform" data-name="进销存 · 省代平台" data-min="8" data-max="18">
+                <div class="scene-top">
+                  <span class="scene-kicker">场景 01 <span class="scene-picked">已选 <b>1</b></span></span>
+                  <span class="scene-price"><span class="cny">¥</span>8–18<span class="unit">万</span></span>
+                </div>
+                <h4>进销存 · 省代平台</h4>
+                <p class="scene-sum">省级采购、物权库存、冬储双账与渠道履约</p>
+                <div class="scene-foot">
+                  <p class="scene-note">物权 / 代管双账，按层级与网点数核定</p>
+                  <button class="scene-add" type="button" aria-pressed="false" aria-label="将 进销存 · 省代平台 加入报价试算"><svg class="icon ico-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon ico-check" aria-hidden="true"><use href="#i-check"/></svg></button>
+                </div>
+              </article>
+              <article class="scene-card" data-scene data-key="trade-pos" data-name="门店 POS 管理" data-min="2" data-max="5">
+                <div class="scene-top">
+                  <span class="scene-kicker">场景 02 <span class="scene-picked">已选 <b>1</b></span></span>
+                  <span class="scene-price"><span class="cny">¥</span>2–5<span class="unit">万</span></span>
+                </div>
+                <h4>门店 POS 管理</h4>
+                <p class="scene-sum">收银 · 会员 · 库存 · 总部配货</p>
+                <div class="scene-foot">
+                  <p class="scene-note">按门店数量核定</p>
+                  <button class="scene-add" type="button" aria-pressed="false" aria-label="将 门店 POS 管理 加入报价试算"><svg class="icon ico-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon ico-check" aria-hidden="true"><use href="#i-check"/></svg></button>
+                </div>
+              </article>
+              <article class="scene-card" data-scene data-key="trade-fin" data-name="财务管理" data-min="4" data-max="10">
+                <div class="scene-top">
+                  <span class="scene-kicker">场景 03 <span class="scene-picked">已选 <b>1</b></span></span>
+                  <span class="scene-price"><span class="cny">¥</span>4–10<span class="unit">万</span></span>
+                </div>
+                <h4>财务管理</h4>
+                <p class="scene-sum">往来闭环、渠道负债与专项核算</p>
+                <div class="scene-foot">
+                  <p class="scene-note">农药行业往来闭环与渠道负债核算</p>
+                  <button class="scene-add" type="button" aria-pressed="false" aria-label="将 财务管理 加入报价试算"><svg class="icon ico-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon ico-check" aria-hidden="true"><use href="#i-check"/></svg></button>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- Management -->
+          <section class="scene-panel" id="panel-mgmt" role="tabpanel" aria-labelledby="tab-mgmt" data-cat="mgmt" hidden>
+            <div class="panel-head"><h3>管理支撑</h3><span>2 个场景</span></div>
+            <div class="scene-grid">
+              <article class="scene-card" data-scene data-key="mgmt-meeting" data-name="会务管理" data-min="2" data-max="4">
+                <div class="scene-top">
+                  <span class="scene-kicker">场景 01 <span class="scene-picked">已选 <b>1</b></span></span>
+                  <span class="scene-price"><span class="cny">¥</span>2–4<span class="unit">万</span></span>
+                </div>
+                <h4>会务管理</h4>
+                <p class="scene-sum">客户登记 · 接待统筹 · 现场签到</p>
+                <div class="scene-foot">
+                  <p class="scene-note">按活动模板化配置</p>
+                  <button class="scene-add" type="button" aria-pressed="false" aria-label="将 会务管理 加入报价试算"><svg class="icon ico-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon ico-check" aria-hidden="true"><use href="#i-check"/></svg></button>
+                </div>
+              </article>
+              <article class="scene-card" data-scene data-key="mgmt-hr" data-name="人资绩效管理" data-min="3" data-max="6">
+                <div class="scene-top">
+                  <span class="scene-kicker">场景 02 <span class="scene-picked">已选 <b>1</b></span></span>
+                  <span class="scene-price"><span class="cny">¥</span>3–6<span class="unit">万</span></span>
+                </div>
+                <h4>人资绩效管理</h4>
+                <p class="scene-sum">人员 · 上岗资格 · 薪酬核算</p>
+                <div class="scene-foot">
+                  <p class="scene-note">含组织、上岗资格、薪酬与绩效</p>
+                  <button class="scene-add" type="button" aria-pressed="false" aria-label="将 人资绩效管理 加入报价试算"><svg class="icon ico-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon ico-check" aria-hidden="true"><use href="#i-check"/></svg></button>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- Registration -->
+          <section class="scene-panel" id="panel-reg" role="tabpanel" aria-labelledby="tab-reg" data-cat="reg" hidden>
+            <div class="panel-head"><h3>农药登记 · 合规</h3><span>2 个场景</span></div>
+            <div class="scene-grid">
+              <article class="scene-card" data-scene data-key="reg-agency" data-name="代办机构" data-min="4" data-max="8">
+                <div class="scene-top">
+                  <span class="scene-kicker">场景 01 <span class="scene-picked">已选 <b>1</b></span></span>
+                  <span class="scene-price"><span class="cny">¥</span>4–8<span class="unit">万</span></span>
+                </div>
+                <h4>代办机构</h4>
+                <p class="scene-sum">按客户交付证据链，控制续展风险与垫资</p>
+                <div class="scene-foot">
+                  <p class="scene-note">多客户并行，含证据链与垫资台账</p>
+                  <button class="scene-add" type="button" aria-pressed="false" aria-label="将 代办机构 加入报价试算"><svg class="icon ico-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon ico-check" aria-hidden="true"><use href="#i-check"/></svg></button>
+                </div>
+              </article>
+              <article class="scene-card" data-scene data-key="reg-enterprise" data-name="企业自用（登记合规）" data-min="3" data-max="6">
+                <div class="scene-top">
+                  <span class="scene-kicker">场景 02 <span class="scene-picked">已选 <b>1</b></span></span>
+                  <span class="scene-price"><span class="cny">¥</span>3–6<span class="unit">万</span></span>
+                </div>
+                <h4>企业自用</h4>
+                <p class="scene-sum">证件资产 · 续展 · 法规合规</p>
+                <div class="scene-foot">
+                  <p class="scene-note">单一主体台账、有效期预警与资料归档</p>
+                  <button class="scene-add" type="button" aria-pressed="false" aria-label="将 农药登记 · 合规 的 企业自用 加入报价试算"><svg class="icon ico-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon ico-check" aria-hidden="true"><use href="#i-check"/></svg></button>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- Lab -->
+          <section class="scene-panel" id="panel-lab" role="tabpanel" aria-labelledby="tab-lab" data-cat="lab" hidden>
+            <div class="panel-head"><h3>实验室</h3><span>3 个场景</span></div>
+            <div class="scene-grid">
+              <article class="scene-card" data-scene data-key="lab-fert" data-name="检测机构 · 化肥" data-min="3" data-max="6">
+                <div class="scene-top">
+                  <span class="scene-kicker">场景 01 <span class="scene-picked">已选 <b>1</b></span></span>
+                  <span class="scene-price"><span class="cny">¥</span>3–6<span class="unit">万</span></span>
+                </div>
+                <h4>检测机构 · 化肥</h4>
+                <p class="scene-sum">客户 · 委托 · 检测 · 报告交付</p>
+                <div class="scene-foot">
+                  <p class="scene-note">委托—检测—报告交付全链</p>
+                  <button class="scene-add" type="button" aria-pressed="false" aria-label="将 检测机构 · 化肥 加入报价试算"><svg class="icon ico-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon ico-check" aria-hidden="true"><use href="#i-check"/></svg></button>
+                </div>
+              </article>
+              <article class="scene-card" data-scene data-key="lab-univ" data-name="高校检测 · 农药" data-min="3" data-max="6">
+                <div class="scene-top">
+                  <span class="scene-kicker">场景 02 <span class="scene-picked">已选 <b>1</b></span></span>
+                  <span class="scene-price"><span class="cny">¥</span>3–6<span class="unit">万</span></span>
+                </div>
+                <h4>高校检测 · 农药</h4>
+                <p class="scene-sum">委托试验 · 小区调查 · 药效评价</p>
+                <div class="scene-foot">
+                  <p class="scene-note">含田间试验、小区调查与药效评价</p>
+                  <button class="scene-add" type="button" aria-pressed="false" aria-label="将 高校检测 · 农药 加入报价试算"><svg class="icon ico-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon ico-check" aria-hidden="true"><use href="#i-check"/></svg></button>
+                </div>
+              </article>
+              <article class="scene-card" data-scene data-key="lab-enterprise" data-name="企业自用 · 农药（实验室）" data-min="3" data-max="6">
+                <div class="scene-top">
+                  <span class="scene-kicker">场景 03 <span class="scene-picked">已选 <b>1</b></span></span>
+                  <span class="scene-price"><span class="cny">¥</span>3–6<span class="unit">万</span></span>
+                </div>
+                <h4>企业自用 · 农药</h4>
+                <p class="scene-sum">检验 · 放行 · 数据完整性</p>
+                <div class="scene-foot">
+                  <p class="scene-note">含留样、放行与数据完整性管理</p>
+                  <button class="scene-add" type="button" aria-pressed="false" aria-label="将 实验室 的 企业自用 · 农药 加入报价试算"><svg class="icon ico-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon ico-check" aria-hidden="true"><use href="#i-check"/></svg></button>
+                </div>
+              </article>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <div class="scene-discount">
+        <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+        <p><strong>多场景折扣：</strong>第二场景 85 折，第三场景起 75 折。上列不含次年起维护费；未列入场景评估后单独报价。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       05 SLA
+       ============================================================ -->
+  <section class="section" id="sla" data-section aria-labelledby="slaTitle">
+    <div class="container">
+      <header class="section-head">
+        <div class="section-meta"><span class="idx">05</span><span class="rule" aria-hidden="true"></span><span class="kicker">服务标准</span></div>
+        <div class="section-row">
+          <h2 id="slaTitle">服务等级 SLA</h2>
+          <span class="tag">两档可选</span>
+        </div>
+        <p class="section-desc">两档服务标准，对应不同业务规模与响应要求。</p>
+      </header>
+
+      <div class="sla-grid">
+        <article class="sla-card">
+          <header class="sla-head">
+            <div class="sla-icon"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg></div>
+            <div>
+              <h3>标准档</h3>
+              <p class="sla-sub">单场景 · 30 人以内</p>
+            </div>
+            <span class="sla-latin">Standard</span>
+          </header>
+          <dl class="sla-rows">
+            <div class="sla-row"><dt>维护费</dt><dd class="accent">场景费 × 20%</dd></div>
+            <div class="sla-row"><dt>产品升级</dt><dd>年度大版本 + 补丁</dd></div>
+            <div class="sla-row"><dt>故障响应</dt><dd>工单 24 小时</dd></div>
+            <div class="sla-row"><dt>巡检备份</dt><dd>每季度 1 次</dd></div>
+            <div class="sla-row"><dt>AI 能力运营</dt><dd>模型与知识库更新</dd></div>
+            <div class="sla-row"><dt>专属客户经理</dt><dd class="muted-val">—</dd></div>
+          </dl>
+        </article>
+
+        <article class="sla-card sla-pro">
+          <header class="sla-head">
+            <div class="sla-icon"><svg class="icon" aria-hidden="true"><use href="#i-crown"/></svg></div>
+            <div>
+              <h3>专业档</h3>
+              <p class="sla-sub">多场景 · 跨地区协同</p>
+            </div>
+            <span class="sla-latin">Professional</span>
+          </header>
+          <dl class="sla-rows">
+            <div class="sla-row"><dt>维护费</dt><dd class="accent">场景费 × 30%</dd></div>
+            <div class="sla-row"><dt>产品升级</dt><dd class="accent">半年一次 + 补丁</dd></div>
+            <div class="sla-row"><dt>故障响应</dt><dd class="accent">工单 8 小时</dd></div>
+            <div class="sla-row"><dt>巡检备份</dt><dd class="accent">每月 1 次</dd></div>
+            <div class="sla-row"><dt>AI 能力运营</dt><dd class="accent">更新 + 新技能优先</dd></div>
+            <div class="sla-row"><dt>专属客户经理</dt><dd class="accent">有 · 季度复盘</dd></div>
+          </dl>
+        </article>
+      </div>
+
+      <p class="sla-note"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span>两档均含场景升级、版本迭代与安全补丁；标准档保底 1 万/年，专业档保底 1.8 万/年。等级可在续费前上调，次年生效。</span></p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       06 Terms
+       ============================================================ -->
+  <section class="section band-warm" id="terms" data-section aria-labelledby="termsTitle">
+    <div class="container">
+      <header class="section-head">
+        <div class="section-meta"><span class="idx">06</span><span class="rule" aria-hidden="true"></span><span class="kicker">合作约定</span></div>
+        <div class="section-row">
+          <h2 id="termsTitle">商务条款</h2>
+          <span class="tag">5 条要点</span>
+        </div>
+        <p class="section-desc">五条关键约定，把合作边界写在前面。</p>
+      </header>
+
+      <div class="terms-grid">
+        <article class="term-card">
+          <div class="term-top"><span class="term-icon"><svg class="icon" aria-hidden="true"><use href="#i-wallet"/></svg></span><span>付款节奏</span></div>
+          <div class="term-value num">5 : 3 : 2</div>
+          <div class="pay-bar" aria-hidden="true"><span class="seg1">50%</span><span class="seg2">30%</span><span class="seg3">20%</span></div>
+          <p class="term-desc">签约 50% · 上线 30% · 验收 20%；维护费每年预付</p>
+        </article>
+        <article class="term-card">
+          <div class="term-top"><span class="term-icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span><span>报价有效期</span></div>
+          <div class="term-value num">30<span class="unit">天</span></div>
+          <p class="term-desc">超期重新核定；定制 2,000 元/人天，5 人天起订</p>
+        </article>
+        <article class="term-card">
+          <div class="term-top"><span class="term-icon"><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg></span><span>实施期调整</span></div>
+          <div class="term-value num">2<span class="unit">轮</span></div>
+          <p class="term-desc">范围内调整含 2 轮；超出部分按变更单计人天</p>
+        </article>
+        <article class="term-card">
+          <div class="term-top"><span class="term-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><span>知识产权</span></div>
+          <div class="term-value">归贵司</div>
+          <p class="term-desc">业务数据与文档归贵司；配置与二开代码供内部使用，不得转售</p>
+        </article>
+      </div>
+
+      <div class="interrupt">
+        <div class="interrupt-icon"><svg class="icon" aria-hidden="true"><use href="#i-bulb"/></svg></div>
+        <div class="interrupt-copy">
+          <p class="interrupt-kicker">维护费中断后</p>
+          <h3>系统照常运行，数据仍归贵司</h3>
+          <p>但以下服务同步停止：产品升级与版本迭代、AI 能力运营与新技能推送、故障响应与巡检。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       07 Process
+       ============================================================ -->
+  <section class="section" id="process" data-section aria-labelledby="processTitle">
+    <div class="container">
+      <header class="section-head">
+        <div class="section-meta"><span class="idx">07</span><span class="rule" aria-hidden="true"></span><span class="kicker">实施路径</span></div>
+        <div class="section-row">
+          <h2 id="processTitle">合作流程</h2>
+          <span class="tag">4 步</span>
+        </div>
+        <p class="section-desc">从第一次沟通到长期运营，四步走完。</p>
+      </header>
+
+      <ol class="process">
+        <li class="step">
+          <span class="step-no" aria-hidden="true">01</span>
+          <div>
+            <h3>需求沟通</h3>
+            <p>明确业务场景、规模与预算区间，确认方案适配选型</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step-no" aria-hidden="true">02</span>
+          <div>
+            <h3>方案与报价</h3>
+            <p>出具场景清单、实施计划与正式报价，确认服务等级</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step-no" aria-hidden="true">03</span>
+          <div>
+            <h3>签约与启动</h3>
+            <p>签署合同付首期款；启动调研，输出需求确认书</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step-no" aria-hidden="true">04</span>
+          <div>
+            <h3>交付与运营</h3>
+            <p>配置开发、培训上线、验收；此后按年提供维护与升级</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       Closing CTA
+       ============================================================ -->
+  <section class="closing" aria-labelledby="closingTitle">
+    <div class="container">
+      <div class="closing-inner">
+        <div class="closing-copy">
+          <p class="closing-kicker">下一步</p>
+          <h2 id="closingTitle">把报价，<br class="closing-br">变成可落地的方案</h2>
+          <p>先选场景，再定部署与服务等级。基于你的业务清单，出具正式报价与实施计划。</p>
+        </div>
+        <div class="closing-actions">
+          <a class="btn btn-primary" href="#scenes">查看场景报价<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <button class="btn btn-ghost" type="button" data-print><svg class="icon" aria-hidden="true"><use href="#i-printer"/></svg>打印 / 导出 PDF</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <a class="brand footer-brand" href="#top" aria-label="晓年科技 · 返回页面顶部">
+        <img class="brand-mark" src="assets/xn-logo-mark.png" width="38" height="38" alt="">
+        <span class="brand-text"><strong>晓年科技</strong></span>
+      </a>
+      <a class="to-top" href="#top">返回顶部<svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
+    </div>
+    <div class="footer-bottom">
+      <p>本页为商务报价说明，最终服务范围、价格与交付周期以双方确认的正式报价单及合同为准。</p>
+      <p class="footer-copy">© 2026 晓年科技</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================================
+     Estimate bar & dialog
+     ============================================================ -->
+<div class="estimate-bar" id="estimateBar" role="region" aria-label="报价试算" hidden>
+  <div class="estimate-info">
+    <span class="est-count"><strong id="estCount">0</strong>个场景已选</span>
+    <span class="est-sep" aria-hidden="true"></span>
+    <span class="est-prefix">首年场景费参考</span>
+    <span class="est-range num" id="estRange">¥0 万</span>
+  </div>
+  <div class="estimate-actions">
+    <button class="est-clear" type="button" id="estClear">清空</button>
+    <button class="btn btn-primary" type="button" id="estOpen">查看报价清单<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+  </div>
+</div>
+
+<dialog class="estimate-dialog" id="estimateDialog" aria-labelledby="dialogTitle">
+  <div class="dialog-head">
+    <div>
+      <h2 id="dialogTitle">报价试算清单</h2>
+      <p>按加入顺序计多场景折扣：第二场景 85 折，第三场景起 75 折。</p>
+    </div>
+    <button class="dialog-close" type="button" id="dialogClose" aria-label="关闭报价清单"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <div class="dialog-body" id="dialogBody"></div>
+  <div class="dialog-foot" id="dialogFoot">
+    <p class="foot-note">最终范围与价格以正式报价单为准</p>
+    <div class="dialog-foot-actions">
+      <button class="btn btn-outline" type="button" id="estCopy"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>复制清单</button>
+      <button class="btn btn-primary" type="button" data-print><svg class="icon" aria-hidden="true"><use href="#i-printer"/></svg>打印 / 导出 PDF</button>
+    </div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js" defer></script>
+</body>
+</html>

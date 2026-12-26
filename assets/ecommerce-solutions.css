@@ -1,0 +1,49 @@
+/* 农资电商方案页（ecommerce-solutions.html）专属样式。
+ * 三套系统：桌面 3 列（共享样式桌面为 5 列，761–1100px 已为 3 列）；试用的三个演示环境桌面 3 列；会务 / 财务要点列表。 */
+
+@media (min-width: 1101px) {
+  #matrix .emvb-k-fx-sys-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 901px) {
+  #trial .emvb-k-fx-trials {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+#meet-fin .ec-list {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+#meet-fin .ec-list li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 13px;
+  line-height: 1.75;
+  color: var(--fx-body);
+}
+
+#meet-fin .ec-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--fx-green);
+}
+
+#meet-fin .emvb-k-fx-trial .emvb-k-fx-h3 {
+  margin-top: 12px;
+}
+
+#meet-fin .emvb-k-fx-trial .emvb-k-fx-p {
+  margin-top: 10px;
+}

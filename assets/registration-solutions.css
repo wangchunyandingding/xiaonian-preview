@@ -1,0 +1,63 @@
+/* 登记代办方案页（registration-solutions.html）专属样式。
+ * 五套系统卡片沿用共享 5 列桌面网格（≤1100px 3 列、≤760px 2 列、≤560px 1 列）；
+ * 财务 / 人资 / 会务三卡桌面 3 列；演示与试用五卡桌面 3 列、第二行居中（3+2）；要点列表。 */
+
+@media (min-width: 901px) {
+  #support .emvb-k-fx-trials {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  #trial .emvb-k-fx-trials {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  #trial .emvb-k-fx-trials > .emvb-k-fx-trial {
+    grid-column: span 2;
+  }
+
+  #trial .emvb-k-fx-trials > .emvb-k-fx-trial:nth-child(4) {
+    grid-column: 2 / span 2;
+  }
+}
+
+.reg-list {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.emvb-k-fx-trial .reg-list {
+  margin-top: 14px;
+}
+
+.reg-list li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 13px;
+  line-height: 1.75;
+  color: var(--fx-body);
+}
+
+.reg-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--fx-green);
+}
+
+.reg-list b {
+  font-weight: 600;
+  color: var(--fx-ink);
+}
+
+#certs .emvb-k-fx-cta,
+#support .emvb-k-fx-cta,
+#trial .emvb-k-fx-cta {
+  padding-top: 16px;
+}

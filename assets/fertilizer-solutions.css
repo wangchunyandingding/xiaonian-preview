@@ -1,0 +1,8 @@
+/* 化肥方案页 · 加入门店 POS 后的局部样式调整（页面专用） */
+
+/* 六套系统卡片：桌面端按 3 列 2 行排布，避免 6 列过窄；760px 以下沿用共享断点 */
+@media (min-width: 761px) {
+  #matrix .emvb-k-fx-sys-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

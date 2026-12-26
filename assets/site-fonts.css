@@ -1,0 +1,53 @@
+/* 全站统一字体：衬线标题 + 无衬线正文
+   全站（官网预览站 41 个页面）共用同一套字体栈：
+   - 正文 / 导航 / 按钮 / 表单：无衬线（Inter + 中文无衬线）
+   - 标题 / 统计数字 / 品牌字标：衬线（Source Serif 4 + 中文衬线）
+   在页面自有样式之后加载，统一 EmVB 主题变量、页面自定义变量与语义标题。 */
+:root {
+  --site-font-sans: "Inter", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  --site-font-serif: "Source Serif 4 Variable", "Source Serif 4", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif;
+
+  /* EmVB 主题变量 */
+  --font-body: var(--site-font-sans);
+  --font-heading: var(--site-font-serif);
+  --font-display: var(--site-font-serif);
+  --emvb-f-brand-body: var(--site-font-sans);
+  --emvb-f-brand-display: var(--site-font-serif);
+
+  /* 页面与历史别名，全部指向同一套字体栈 */
+  --serif: var(--site-font-serif);
+  --pos-serif: var(--site-font-serif);
+  --hm-serif: var(--site-font-serif);
+  --ab-serif: var(--site-font-serif);
+  --ct-serif: var(--site-font-serif);
+  --g-serif: var(--site-font-serif);
+  --wb-serif: var(--site-font-serif);
+  --wc-serif: var(--site-font-serif);
+  --p-serif: var(--site-font-serif);
+  --cs-serif: var(--site-font-serif);
+  --fc-serif: var(--site-font-serif);
+  --wm-serif: var(--site-font-serif);
+  --p-sans: var(--site-font-sans);
+}
+
+body,
+html body {
+  font-family: var(--site-font-sans);
+}
+
+/* 语义标题统一为衬线 */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--site-font-serif);
+}
+
+/* 旧版二级页的统计数字与新版对齐为衬线 */
+.cs-stat strong,
+.fc-stat strong,
+.wm-stat strong {
+  font-family: var(--site-font-serif);
+}

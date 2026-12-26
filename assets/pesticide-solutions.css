@@ -1,0 +1,66 @@
+/* 农药制剂解决方案页（pesticide-solutions.html）专属样式。
+ * 只补充本页新结构（分组小标题、七套系统逐套详解、联动卡）；其余沿用整站蓝色 fx-* 体系。
+ * 颜色全部读取 :root 上的 --fx-* 变量，不新增主题色。 */
+
+/* 01 · 七套系统：企业自用 5 套 + 服务机构版 2 套 的分组 */
+.pst-group + .pst-group { margin-top: 40px; }
+.pst-group-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin: 0 0 16px; }
+.pst-group-t { margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; color: var(--fx-ink); }
+.pst-group-t span { margin-left: 8px; font-size: 11.5px; font-weight: 500; color: var(--fx-green7); background: var(--fx-green50); border-radius: 3px; padding: 3px 7px; letter-spacing: 0.04em; }
+.pst-group-n { margin: 0; font-size: 12.5px; line-height: 1.6; color: var(--fx-muted); }
+.pst-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+
+/* 03 · 一条主线：联动四卡 */
+.pst-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 36px; }
+.pst-lcard { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--fx-line); border-top: 2px solid var(--fx-green); border-radius: 8px; padding: 24px 24px 22px; }
+.pst-lcard h3 { margin: 10px 0 0; font-size: 18px; font-weight: 600; line-height: 1.4; letter-spacing: -0.01em; color: var(--fx-ink); }
+.pst-lcard p { margin: 10px 0 0; font-size: 13.5px; line-height: 1.8; color: var(--fx-body); }
+.pst-lcard .pst-arrow { margin-top: auto; padding-top: 18px; font-size: 12.5px; color: var(--fx-muted); }
+.pst-lcard .pst-arrow a { color: var(--fx-green7); text-decoration: none; }
+.pst-lcard .pst-arrow a:hover { text-decoration: underline; }
+
+/* 04 · 逐套看 */
+.pst-intro { padding: 88px 24px 24px; }
+.pst-intro .emvb-layout-section-inner { max-width: 1140px; margin-inline: auto; }
+.pst-intro .emvb-k-fx-head { margin-bottom: 0; }
+.pst-sys { background: #fff; padding-top: 76px; padding-bottom: 76px; }
+.pst-soft { background: var(--fx-soft); }
+.pst-sys-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: 56px; align-items: center; }
+.pst-copy, .pst-figure { min-width: 0; }
+.pst-sys--flip .pst-copy { order: 2; }
+.pst-sys--flip .pst-figure { order: 1; }
+.pst-kicker { margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; color: var(--fx-green7); }
+.pst-name { margin: 12px 0 0; font-size: 30px; line-height: 1.28; font-weight: 600; letter-spacing: -0.02em; color: var(--fx-ink); }
+.pst-lead { margin: 16px 0 0; font-size: 14.5px; line-height: 1.85; color: #475569; }
+.pst-points { list-style: none; margin: 24px 0 0; padding: 0; }
+.pst-points li { padding: 14px 0; border-top: 1px solid var(--fx-line); }
+.pst-points li:last-child { padding-bottom: 0; }
+.pst-points b { display: block; margin-bottom: 5px; font-size: 11.5px; font-weight: 600; letter-spacing: 0.06em; color: var(--fx-green7); }
+.pst-points span { display: block; font-size: 13.5px; line-height: 1.8; color: var(--fx-body); }
+.pst-fit { margin: 18px 0 0; padding-top: 16px; border-top: 1px solid var(--fx-line); font-size: 13px; line-height: 1.75; color: var(--fx-body); }
+.pst-fit strong { margin-right: 6px; font-weight: 600; color: var(--fx-ink); }
+.pst-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-top: 18px; }
+.pst-try { display: inline-flex; align-items: center; gap: 8px; padding: 11px 16px; border-radius: 4px; background: var(--fx-green); color: #fff; font-size: 13px; font-weight: 500; line-height: 1; text-decoration: none; transition: background 0.2s; }
+.pst-try:hover { background: var(--fx-green7); color: #fff; }
+.pst-try span { font-size: 12px; font-weight: 400; opacity: 0.82; }
+.pst-demo-cap { margin: 10px 0 0; font-size: 11.5px; line-height: 1.6; color: var(--fx-faint); }
+.pst-figure { margin: 0; }
+.pst-frame { padding: 8px; background: #fff; border: 1px solid var(--fx-line); border-radius: 10px; box-shadow: 0 30px 60px -44px rgba(11, 31, 58, 0.55); }
+.pst-frame img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.pst-figure figcaption { margin-top: 12px; font-size: 12px; line-height: 1.7; color: var(--fx-muted); }
+
+/* 试用区补充说明 */
+.pst-trial-note { margin: 24px 0 0; font-size: 12px; line-height: 1.75; color: var(--fx-muted); }
+
+@media (max-width: 980px) {
+  .pst-sys-grid { grid-template-columns: 1fr; gap: 28px; }
+  .pst-sys--flip .pst-copy, .pst-sys--flip .pst-figure { order: 0; }
+  .pst-name { font-size: 25px; }
+}
+@media (max-width: 720px) {
+  .pst-intro { padding: 56px 20px 8px; }
+  .pst-sys { padding-top: 44px; padding-bottom: 44px; }
+  .pst-grid-2, .pst-links { grid-template-columns: 1fr; }
+  .pst-group-head { flex-direction: column; gap: 6px; }
+  .pst-try { width: 100%; justify-content: center; }
+}
